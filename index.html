@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn thi Kinh tế chính trị Mác – Lênin | 6 Chương & 8 Dạng Bài tập</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="brand-badge">Ôn thi Kết thúc Học phần</div>
+      <div class="sidebar-title">Kinh tế chính trị<br />Mác – Lênin</div>
+      <div class="sidebar-subtitle">6 Chương trọng tâm • 8 Dạng bài tập</div>
+    </div>
+
+    <div class="progress-box">
+      <div class="progress-label">
+        <span>Tiến độ ôn tập</span>
+        <span id="progressText">0/6 chương (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" id="sidebarNav"></nav>
+
+    <div class="sidebar-footer">
+      <button class="sidebar-action-btn" id="themeToggle">☾ Chế độ Tối</button>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Tìm từ khóa, công thức, dạng bài tập (VD: cấu tạo hữu cơ, giá cả sản xuất, Dạng 5...)"
+        />
+        <button class="search-clear" id="searchClear" aria-label="Xóa tìm kiếm">✕</button>
+      </div>
+      <div class="topbar-controls">
+        <button class="pill-btn" id="printBtn">⎙ In trang này</button>
+        <button class="pill-btn primary" id="printAllBtn">⎙ In toàn bộ 6 Chương (PDF)</button>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent"></main>
+  </div>
+
+  <script src="data-theory.js"></script>
+  <script src="data-exercises.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
